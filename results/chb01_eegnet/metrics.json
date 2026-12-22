@@ -1,0 +1,35 @@
+{
+  "patient": "chb01",
+  "model": "eegnet",
+  "n_params": 1649,
+  "window": {
+    "auroc": 0.9972126187150018,
+    "sensitivity": 0.9642857142857143,
+    "specificity": 0.9916180458542198,
+    "f1": 0.6708074534161491,
+    "n_windows": 12281,
+    "n_seizure_windows": 112
+  },
+  "event": {
+    "seizures": 7,
+    "detected": 7,
+    "event_sensitivity": 1.0,
+    "false_alarms_per_hour": 0.5129875417311294,
+    "median_latency_s": 8.0,
+    "hours": 13.645555555555555
+  },
+  "config": {
+    "patient": "chb01",
+    "model": "eegnet",
+    "epochs": 15,
+    "batch": 64,
+    "lr": 0.001,
+    "neg_ratio": 5,
+    "smooth": 3,
+    "threshold": 0.5,
+    "seed": 0,
+    "synthetic": false,
+    "out": "results"
+  },
+  "train_time_s": 284.0
+}
